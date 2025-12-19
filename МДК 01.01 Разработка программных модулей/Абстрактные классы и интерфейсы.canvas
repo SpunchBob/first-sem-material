@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"dbfeae98ea1b7853","type":"group","x":-266,"y":-139,"width":577,"height":439,"label":"Абстрактные классы и интерфейсы"},
+		{"id":"ac6e7c5cc80f8ee8","type":"text","text":"Абстрактный класс","x":-246,"y":-119,"width":250,"height":60,"color":"1"},
+		{"id":"aa65b9604a379ab1","type":"text","text":"Данные и не абстрактные методы","x":-246,"y":-20,"width":250,"height":60,"color":"1"},
+		{"id":"072914e2dd5745b9","type":"text","text":"Может наследоваться только от одного класса","x":-246,"y":60,"width":250,"height":60,"color":"1"},
+		{"id":"91b99ccd06dd3173","type":"text","text":"Может иметь не открытые элементы","x":-246,"y":140,"width":250,"height":60,"color":"1"},
+		{"id":"3cf3a50753dda457","type":"text","text":"Может иметь конструктор","x":-246,"y":220,"width":250,"height":60,"color":"1"},
+		{"id":"a918ca07ee49a5d0","type":"text","text":"Интерфейс","x":41,"y":-119,"width":250,"height":60,"color":"6"},
+		{"id":"f70870bd17555a25","type":"text","text":"Только описание свойства методов","x":41,"y":-20,"width":250,"height":60,"color":"6"},
+		{"id":"f97b6d371d046d75","type":"text","text":"Множественное наследование","x":41,"y":60,"width":250,"height":60,"color":"6"},
+		{"id":"35b2fa6ec5cef012","type":"text","text":"Все элементы открыты","x":41,"y":140,"width":250,"height":60,"color":"6"},
+		{"id":"32ef2211ad24467f","type":"text","text":"Не имеет конструктора","x":40,"y":220,"width":250,"height":60,"color":"6"}
+	],
+	"edges":[
+		{"id":"1215f64c2cac3b4d","fromNode":"ac6e7c5cc80f8ee8","fromSide":"bottom","toNode":"aa65b9604a379ab1","toSide":"top"},
+		{"id":"38fc50aa56565cd9","fromNode":"aa65b9604a379ab1","fromSide":"bottom","toNode":"072914e2dd5745b9","toSide":"top"},
+		{"id":"b8a0a7bfa33a2153","fromNode":"072914e2dd5745b9","fromSide":"bottom","toNode":"91b99ccd06dd3173","toSide":"top"},
+		{"id":"c807bc832fbbb92e","fromNode":"91b99ccd06dd3173","fromSide":"bottom","toNode":"3cf3a50753dda457","toSide":"top"},
+		{"id":"7314e66015defbd6","fromNode":"a918ca07ee49a5d0","fromSide":"bottom","toNode":"f70870bd17555a25","toSide":"top"},
+		{"id":"a713b652349fa081","fromNode":"f70870bd17555a25","fromSide":"bottom","toNode":"f97b6d371d046d75","toSide":"top"},
+		{"id":"e1b5d696139adf3a","fromNode":"f97b6d371d046d75","fromSide":"bottom","toNode":"35b2fa6ec5cef012","toSide":"top"},
+		{"id":"73510d183deebefc","fromNode":"35b2fa6ec5cef012","fromSide":"bottom","toNode":"32ef2211ad24467f","toSide":"top"}
+	]
+}

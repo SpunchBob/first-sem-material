@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"932fc3aea8549b7f","x":-260,"y":-120,"width":250,"height":60,"type":"text","text":"Входной поток"},
+		{"id":"7fb7adf0703577f0","x":-260,"y":20,"width":250,"height":60,"type":"text","text":""},
+		{"id":"5abefae5ee882b0f","x":-260,"y":160,"width":250,"height":60,"type":"text","text":"Выходной поток"}
+	],
+	"edges":[
+		{"id":"064e799ffca31cf3","fromNode":"932fc3aea8549b7f","fromSide":"bottom","toNode":"7fb7adf0703577f0","toSide":"top"},
+		{"id":"eaca0df4f5bab807","fromNode":"7fb7adf0703577f0","fromSide":"bottom","toNode":"5abefae5ee882b0f","toSide":"top"}
+	]
+}
